@@ -1,0 +1,19 @@
+# Virtual environments & caches
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+ENV/
+.streamlit/
+
+# Local data / large raw corpora (keep shakespeare_gpt_1.pth and vocab_config.json tracked)
+input.txt
+*.zip
+
+# IDE & OS clutter
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
